@@ -24,11 +24,13 @@
 
   ```
   $ mkdir   ~/web_mobile/cache
+
   $ chmod 777  ~/web_mobile/cache
   ```
 + 生成有效的配置文件
   ```
   $ cp   /tmp/ckFrontend_share/config.php    ~/web_mobile/config/config.php
+
   $ cp  ~/web_mobile/config/redis.php-dist    ~/web_mobile/config/redis.php
   ```
 
@@ -38,6 +40,7 @@
 
   ```
   $ cd ~/web_mobile
+
   $ hg branch yuanxiaomin_v2.2
   ```
 
