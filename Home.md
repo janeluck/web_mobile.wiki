@@ -13,7 +13,7 @@
 + 连接ssh
  
 
-+ pull代码
++ clone代码
   ```
   $ hg clone https://hgcode.yonyouup.cn/web/web_mobile_yuanxiaomin   ~/web_mobile
   ```
