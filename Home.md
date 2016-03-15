@@ -53,3 +53,13 @@
 
 + [token生成地址](http://10.11.81.38:91/common/login/loginAll?username=yuanjinga@yonyou.com&password=111111&client_id=snsadr&client_secret=40294b7d3fa45a0667fcd43f3d7bb279)
 (字段名称： `access_token`)
+
+###6. hg配置
+
++ 编辑 ~/web_mobile/.hg/hgrc
+
+  ```
+  [paths]
+  default = https://hgcode.yonyouup.cn/web/web_mobile
+  default-push = https://hgcode.yonyouup.cn/web/web_mobile_yuanxiaomin
+  ```
